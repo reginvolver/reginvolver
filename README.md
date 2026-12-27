@@ -14,14 +14,16 @@ ethos       : fail-closed boundaries, deterministic state machines, evidence bef
 
 ---
 
-### Selected Open Source & Engineering Work
+### Open Source Contributions
 
-| Project | Stack | Focus |
+| Project | Stack | Highlights |
 | :--- | :---: | :--- |
-| [**deepcoldy/botmux**](https://github.com/deepcoldy/botmux) *(Contributor)* | `TypeScript` · `Bun` | Hardening multi-agent CLI orchestration, IM gateways (Lark / WeCom), sandboxing, SQLite indexing, and dashboard performance across 50+ PRs. |
-| [**antispam**](https://github.com/reginvolver/antispam) | `Java` · `Spring Boot` | High-throughput real-time risk control engine built on a parallel **DAG** execution graph with dynamic Aviator rule evaluation and flexible policy routing. |
-| [**rc_reginvolver**](https://github.com/reginvolver/rc_reginvolver) | `Go` · `PostgreSQL` | Reliable enterprise webhook/API notification & retry gateway using `SKIP LOCKED` durable queues, per-domain token-bucket rate limiting, and exponential backoff. |
-| [**recruit-backend**](https://github.com/reginvolver/recruit-backend) | `Java` · `Spring` | Modular recruitment platform backend (`14★`) with clean domain layering and production-ready service APIs. |
+| [**deepcoldy/botmux**](https://github.com/deepcoldy/botmux) | `TypeScript` · `Bun` | Core contributor across **60+ PRs** — hardening multi-agent CLI orchestration, Lark & WeCom gateways, fail-closed sandboxing & environment isolation, SQLite indexing, crash-safe persistence, and Dashboard performance. |
+
+#### Recent Focus Areas
+- **Security & Isolation** — fail-closed filesystem/Seatbelt policy boundaries, `O_NOFOLLOW`/`O_NONBLOCK` FIFO/symlink DoS defense, cross-process credential & `DYLD_*` scrubbing, same-origin plugin loading & SSRF guards.
+- **Storage & Query Performance** — SQLite covering indexes & N+1 elimination, lazy write-lock point lookups, incremental JSONL baseline indexing, and bounded stat/digest caches.
+- **Distributed Reliability** — single-flight circuit breakers & token refresh, `fsync` two-phase crash recovery, tunnel backoff anti-storm, and deterministic clock/lifecycle fencing.
 
 ---
 
